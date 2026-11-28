@@ -1,0 +1,350 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<title>Rosey Bush African Braiding | Knotless, Boho &amp; Kids' Braids · Lowell, MA</title>
+<meta name="description" content="Rosey Bush African Braiding Hair, 771 Broadway St, Lowell MA. Knotless, boho, twists, cornrows and kids' braids. 4.9 stars from 104 Google reviews. Your hair is prepped before you arrive. Text 978-770-5916.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Familjen+Grotesk:ital,wght@0,400;0,500;0,700;1,500&family=Gloria+Hallelujah&display=swap">
+<style>
+/* Rosey Bush: no logo, colours or socials anywhere (checked Maps, IG, FB, TikTok), so the look comes from HER WORK:
+   honey-blonde, burgundy and deep-brown braiding hair, gold salon chairs, mirrors. Concept from her reviews:
+   "ready when you walk in" (hair already separated, starts on time), kids welcome, gentle with tender heads.
+   Structure (new): prep-table hero with SVG hair bundles + appointment ticket; the visit as a timeline; a sideways
+   "style ribbon" pinned on scroll; kids section; "before you come" parking card; sticky-note reviews on a mirror;
+   inspo-photo booking -> WhatsApp. Familjen Grotesk + Gloria Hallelujah. */
+:root { --brown: #2a1712; --brown-2: #3d241b; --honey: #d39a4a; --honey-l: #f2d29b; --burg: #7d1f3f; --cream: #fbf3e8; --blush: #f6dfd6;
+  --ink: #24150f; --mute: #6f5d55; --sans: "Familjen Grotesk", system-ui, sans-serif; --hand: "Gloria Hallelujah", cursive; }
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { margin: 0; background: var(--cream); color: var(--ink); font: 400 18px/1.6 var(--sans); -webkit-font-smoothing: antialiased; }
+a { color: inherit; }
+.wrap { width: min(1180px, 100% - 40px); margin-inline: auto; }
+h1, h2, h3 { font-family: var(--sans); font-weight: 700; letter-spacing: -.02em; }
+.tag { font: 700 12.5px/1 var(--sans); letter-spacing: .22em; text-transform: uppercase; color: var(--burg); }
+.btn { display: inline-flex; align-items: center; gap: 10px; padding: 15px 24px; border-radius: 14px; background: var(--burg); color: #fff; text-decoration: none;
+  font: 700 16px/1 var(--sans); border: 2px solid var(--burg); cursor: pointer; }
+.btn.honey { background: var(--honey); border-color: var(--honey); color: var(--brown); }
+.btn.line { background: transparent; color: var(--brown); border-color: var(--brown); }
+
+/* NAV */
+nav.top { position: sticky; top: 0; z-index: 30; background: rgba(42,23,18,.94); backdrop-filter: blur(8px); color: #fff; }
+nav.top .wrap { display: flex; align-items: center; justify-content: space-between; height: 66px; gap: 12px; }
+.brand { text-decoration: none; font: 700 22px/1 var(--sans); letter-spacing: -.02em; }
+.brand span { color: var(--honey); }
+.brand small { display: block; font: 500 10.5px var(--sans); letter-spacing: .24em; text-transform: uppercase; color: #cdb3a6; margin-top: 4px; }
+.links { display: flex; gap: 24px; font-size: 15.5px; }
+.links a { text-decoration: none; color: #e9d8cf; } .links a:hover { color: var(--honey-l); }
+.menu-btn { display: none; white-space: nowrap; background: var(--honey); color: var(--brown); border: 0; border-radius: 12px; padding: 10px 14px; font: 700 14px var(--sans); cursor: pointer; }
+.drawer { display: none; }
+
+/* HERO: the prep table (wood grain) with bundles laid out + appointment ticket */
+.hero { position: relative; overflow: hidden; color: #fff; padding: 70px 0 90px; background-color: #4a2c1f;
+  background-image: repeating-linear-gradient(91deg, rgba(0,0,0,.12) 0 2px, transparent 2px 11px), repeating-linear-gradient(89deg, rgba(255,220,170,.05) 0 1px, transparent 1px 37px),
+    radial-gradient(ellipse at 70% 30%, rgba(255,200,140,.25), transparent 60%), linear-gradient(180deg, #4a2c1f, #2f1a12); }
+.hero .wrap { display: grid; grid-template-columns: 1fr 1fr; gap: 50px; align-items: center; }
+.hero .tag { color: var(--honey-l); }
+.hero h1 { margin: 14px 0 16px; font-size: clamp(44px, 6.2vw, 84px); line-height: .98; }
+.hero h1 em { font-style: italic; font-weight: 500; color: var(--honey); }
+.hero p { color: #ecd9cd; font-size: 19.5px; max-width: 30em; margin: 0 0 28px; }
+.ctas { display: flex; gap: 12px; flex-wrap: wrap; }
+.hero .btn.line { color: #fff; border-color: rgba(255,255,255,.6); }
+.rating { display: flex; align-items: center; gap: 10px; margin-top: 26px; color: #ecd9cd; font-size: 15.5px; }
+.rating b { color: var(--honey); letter-spacing: .1em; font-size: 18px; }
+.table { position: relative; height: 520px; }
+.bundles { position: absolute; inset: 0; }
+.bundle { position: absolute; width: 46px; border-radius: 6px 6px 24px 24px; transform-origin: 50% 0;
+  background: repeating-linear-gradient(90deg, rgba(255,255,255,.14) 0 2px, transparent 2px 5px), var(--c); box-shadow: 0 14px 18px -10px rgba(0,0,0,.6); }
+.bundle::before { content: ""; position: absolute; left: -4px; right: -4px; top: 18%; height: 14px; border-radius: 4px; background: #f3ede4; box-shadow: inset 0 -3px 0 rgba(0,0,0,.12); }
+.ticket { position: absolute; right: 2%; bottom: 6%; width: 270px; background: var(--cream); color: var(--ink); border-radius: 14px; padding: 18px 20px 16px; transform: rotate(-4deg);
+  box-shadow: 0 24px 40px -18px rgba(0,0,0,.7); }
+.ticket::before { content: ""; position: absolute; left: 0; right: 0; top: 64px; border-top: 2px dashed #d9c4b3; }
+.ticket small { font: 700 11px var(--sans); letter-spacing: .2em; text-transform: uppercase; color: var(--mute); }
+.ticket .time { font: 700 46px/1 var(--sans); letter-spacing: -.03em; color: var(--burg); }
+.ticket ul { list-style: none; margin: 22px 0 0; padding: 0; display: grid; gap: 6px; font-size: 15.5px; }
+.ticket li::before { content: "✓ "; color: #2f7a3a; font-weight: 700; }
+.photo-card { position: absolute; left: 4%; top: 2%; width: 210px; border: 8px solid #fff; border-bottom-width: 34px; transform: rotate(5deg); box-shadow: 0 20px 34px -16px rgba(0,0,0,.7); }
+.photo-card img { width: 100%; height: 250px; object-fit: cover; display: block; }
+.photo-card span { position: absolute; left: 0; right: 0; bottom: -28px; text-align: center; font: 400 15px var(--hand); color: var(--ink); }
+
+/* VISIT timeline: soft blush with hand-drawn dotted path */
+.visit { position: relative; overflow: hidden; padding: 100px 0; background-color: var(--blush);
+  background-image: radial-gradient(circle, rgba(125,31,63,.12) 1.4px, transparent 2px); background-size: 24px 24px; }
+.visit h2, .ribbon h2, .kids h2, .before h2, .mirror h2, .book h2 { margin: 12px 0 12px; font-size: clamp(36px, 4.6vw, 60px); line-height: 1.02; }
+.visit .lead { color: var(--mute); max-width: 32em; }
+.steps { position: relative; margin-top: 46px; display: grid; gap: 22px; }
+.steps::before { content: ""; position: absolute; left: 33px; top: 10px; bottom: 10px; border-left: 3px dotted var(--burg); }
+.step { position: relative; display: grid; grid-template-columns: 70px 1fr; gap: 18px; align-items: start; }
+.step .clock { width: 68px; height: 68px; border-radius: 50%; background: #fff; border: 3px solid var(--burg); display: grid; place-items: center; font: 700 14px var(--sans); color: var(--burg); z-index: 1; }
+.step .card { background: #fff; border-radius: 18px; padding: 18px 22px; box-shadow: 0 16px 30px -24px rgba(42,23,18,.6); }
+.step h3 { margin: 0 0 4px; font-size: 22px; }
+.step p { margin: 0; color: var(--mute); font-size: 16.5px; }
+.step q { display: block; margin-top: 8px; font: 400 15px var(--hand); color: var(--burg); quotes: "“" "”"; }
+
+/* STYLE RIBBON: pinned horizontal scroll on deep brown with braid-pattern edges */
+.ribbon { position: relative; overflow: hidden; background: var(--brown); color: #fff; padding: 90px 0 70px; }
+.ribbon::before, .ribbon::after { content: ""; position: absolute; left: 0; right: 0; height: 18px;
+  background: repeating-linear-gradient(60deg, var(--honey) 0 6px, transparent 6px 12px), repeating-linear-gradient(-60deg, var(--burg) 0 6px, transparent 6px 12px); opacity: .8; }
+.ribbon::before { top: 0; } .ribbon::after { bottom: 0; }
+.ribbon .tag { color: var(--honey-l); }
+.ribbon .head { display: flex; justify-content: space-between; align-items: end; gap: 20px; flex-wrap: wrap; }
+.ribbon .head p { color: #d9c4b8; margin: 0; max-width: 26em; }
+.strip { display: flex; gap: 18px; margin-top: 40px; padding-left: max(20px, calc((100% - 1180px) / 2)); width: max-content; }
+.strip figure { margin: 0; width: 300px; flex: none; position: relative; border-radius: 22px; overflow: hidden; background: #1a0e0a; }
+.strip figure:nth-child(3n+2) { margin-top: 40px; }
+.strip img { width: 100%; height: 420px; object-fit: cover; display: block; }
+.strip figcaption { position: absolute; left: 12px; bottom: 12px; background: rgba(42,23,18,.82); padding: 7px 12px; border-radius: 10px; font: 700 13.5px var(--sans); color: var(--honey-l); }
+.swipe { margin-top: 22px; text-align: center; color: #bfa99d; font-size: 14px; }
+
+/* KIDS: warm cream with crayon squiggles */
+.kids { position: relative; overflow: hidden; padding: 100px 0; background-color: var(--cream);
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='260' height='200'%3E%3Cg fill='none' stroke-width='3' stroke-linecap='round'%3E%3Cpath d='M20 40 q15 -20 30 0 t30 0 t30 0' stroke='%23d39a4a' stroke-opacity='.25'/%3E%3Cpath d='M150 150 q15 -20 30 0 t30 0' stroke='%237d1f3f' stroke-opacity='.18'/%3E%3Ccircle cx='200' cy='50' r='10' stroke='%237d1f3f' stroke-opacity='.15'/%3E%3Cpath d='M50 160 l10 -18 l10 18 z' stroke='%23d39a4a' stroke-opacity='.25'/%3E%3C/g%3E%3C/svg%3E"); background-size: 260px 200px; }
+.kids .grid { display: grid; grid-template-columns: .9fr 1.1fr; gap: 56px; align-items: center; }
+.kids .pics { position: relative; height: 480px; }
+.kids .pics img { position: absolute; width: 58%; height: 360px; object-fit: cover; border-radius: 24px; border: 8px solid #fff; box-shadow: 0 24px 40px -22px rgba(42,23,18,.6); }
+.kids .pics img:first-child { left: 0; top: 0; transform: rotate(-4deg); }
+.kids .pics img:last-child { right: 0; bottom: 0; transform: rotate(4deg); }
+.kids ul { list-style: none; padding: 0; margin: 20px 0 26px; display: grid; gap: 12px; }
+.kids li { display: flex; gap: 12px; align-items: baseline; font-size: 18px; }
+.kids li b { color: var(--burg); }
+.kids blockquote { margin: 0 0 24px; font: 400 18px/1.6 var(--hand); color: var(--burg); border-left: 4px solid var(--honey); padding-left: 16px; }
+
+/* BEFORE YOU COME: street-map texture */
+.before { position: relative; overflow: hidden; padding: 90px 0; background-color: #efe6da;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='300' height='300'%3E%3Cg fill='none' stroke='%232a1712' stroke-opacity='.08'%3E%3Cpath d='M0 90 C100 80 180 120 300 70' stroke-width='14'/%3E%3Cpath d='M80 0 L120 300' stroke-width='8'/%3E%3Cpath d='M0 230 L300 260' stroke-width='6'/%3E%3Cpath d='M230 0 C210 100 260 200 220 300' stroke-width='8'/%3E%3C/g%3E%3C/svg%3E"); background-size: 300px 300px; }
+.before .grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; margin-top: 30px; }
+.tip { background: #fff; border-radius: 20px; padding: 24px; box-shadow: 0 16px 30px -24px rgba(42,23,18,.6); border-top: 6px solid var(--honey); }
+.tip .ic { font-size: 30px; }
+.tip h3 { margin: 10px 0 6px; font-size: 21px; }
+.tip p { margin: 0; color: var(--mute); font-size: 16px; }
+.tip.park { border-top-color: var(--burg); }
+
+/* MIRROR reviews: salon mirror with bulbs + sticky notes */
+.mirror { position: relative; padding: 90px 0 100px; background: var(--brown-2); color: #fff; overflow: hidden; }
+.mirror .tag { color: var(--honey-l); }
+.glass { position: relative; margin-top: 30px; border-radius: 30px; padding: 46px 40px; background: linear-gradient(135deg, #cfd8dc 0%, #eef3f5 35%, #c3ccd0 60%, #e5ecee 100%);
+  border: 14px solid #b8913f; box-shadow: inset 0 0 40px rgba(0,0,0,.15), 0 30px 60px -30px #000; }
+.glass::before { content: ""; position: absolute; inset: 0; border-radius: 16px; background: linear-gradient(115deg, transparent 30%, rgba(255,255,255,.55) 38%, transparent 46%); pointer-events: none; }
+.bulbs { position: absolute; left: 30px; right: 30px; top: -30px; display: flex; justify-content: space-between; }
+.bulbs i { width: 22px; height: 22px; border-radius: 50%; background: #fff6d8; box-shadow: 0 0 18px 6px rgba(255,230,160,.8); }
+.notes { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; position: relative; }
+.note { background: #fff6b8; color: var(--ink); padding: 20px 18px 18px; font: 400 15.5px/1.55 var(--hand); box-shadow: 0 14px 20px -12px rgba(0,0,0,.45); position: relative; }
+.note:nth-child(2) { background: #ffd6e0; transform: rotate(2deg); } .note:nth-child(3) { background: #d6f0ff; transform: rotate(-2deg); }
+.note:nth-child(4) { background: #ffe0b8; transform: rotate(1.5deg); } .note:nth-child(5) { background: #e3f7cf; transform: rotate(-1deg); } .note:nth-child(1) { transform: rotate(-2deg); }
+.note::before { content: ""; position: absolute; left: 50%; top: -10px; width: 70px; height: 20px; transform: translateX(-50%) rotate(-3deg); background: rgba(255,255,255,.6); }
+.note b { display: block; margin-top: 10px; font: 700 13px var(--sans); color: var(--mute); }
+
+/* BOOK: inspo-photo form on blush linen */
+.book { position: relative; padding: 100px 0; background-color: var(--blush);
+  background-image: repeating-linear-gradient(0deg, rgba(125,31,63,.04) 0 1px, transparent 1px 4px), repeating-linear-gradient(90deg, rgba(125,31,63,.04) 0 1px, transparent 1px 4px); }
+.book .grid { display: grid; grid-template-columns: 1fr 1fr; gap: 50px; align-items: start; }
+.book dl { display: grid; gap: 14px; margin: 24px 0; }
+.book dt { font: 700 12px var(--sans); letter-spacing: .2em; text-transform: uppercase; color: var(--burg); }
+.book dd { margin: 4px 0 0; }
+.book dd a { text-decoration: none; border-bottom: 2px solid var(--honey); }
+.book iframe { width: 100%; height: 230px; border: 0; border-radius: 20px; display: block; }
+form.f { background: #fff; border-radius: 24px; padding: 30px; box-shadow: 0 30px 50px -30px rgba(42,23,18,.6); display: grid; gap: 14px; }
+form.f h3 { margin: 0; font-size: 26px; }
+form.f label { display: grid; gap: 6px; font: 700 12px var(--sans); letter-spacing: .18em; text-transform: uppercase; color: var(--mute); }
+form.f input, form.f select, form.f textarea { font: 400 16.5px var(--sans); padding: 12px 14px; border-radius: 12px; border: 2px solid #ead8cc; background: var(--cream); color: var(--ink); width: 100%; }
+.who { display: flex; gap: 8px; flex-wrap: wrap; }
+.who button { border: 2px solid var(--burg); background: #fff; color: var(--burg); border-radius: 999px; padding: 9px 16px; font: 700 14.5px var(--sans); cursor: pointer; }
+.who button.on { background: var(--burg); color: #fff; }
+.hint { font: 400 14px var(--hand); color: var(--burg); }
+footer { background: var(--brown); color: #cdb3a6; padding: 30px 0; font-size: 14.5px; }
+footer .wrap { display: flex; justify-content: space-between; gap: 16px; flex-wrap: wrap; }
+
+@media (max-width: 900px) {
+  .links, nav.top .btn { display: none; } .menu-btn { display: inline-block; }
+  .drawer.open { display: grid; position: fixed; inset: 66px 0 auto 0; z-index: 29; background: var(--brown); padding: 8px 20px 18px; }
+  .drawer a { text-decoration: none; color: #fff; padding: 12px 0; border-bottom: 1px solid rgba(255,255,255,.1); font: 700 19px var(--sans); }
+  .hero .wrap, .kids .grid, .book .grid { grid-template-columns: 1fr; gap: 34px; }
+  .table { height: 420px; } .photo-card { width: 160px; } .photo-card img { height: 190px; } .ticket { width: 230px; }
+  .before .grid, .notes { grid-template-columns: 1fr; }
+  .kids .pics { height: 380px; } .kids .pics img { height: 280px; }
+  .strip figure { width: 240px; } .strip img { height: 330px; }
+  .glass { padding: 40px 18px; border-width: 10px; }
+}
+</style>
+<style>body{margin:0}</style>
+</head>
+<body>
+
+<nav class="top"><div class="wrap">
+  <a class="brand" href="#top">Rosey <span>Bush</span><small>African braiding · Lowell</small></a>
+  <div class="links"><a href="#visit">Your visit</a><a href="#styles">Styles</a><a href="#kids">Kids</a><a href="#before">Before you come</a></div>
+  <a class="btn honey" href="#book">Book with Rosey</a>
+  <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="drawer">☰ Menu</button>
+</div></nav>
+<div class="drawer" id="drawer"><a href="#visit">Your visit</a><a href="#styles">Styles</a><a href="#kids">Kids</a><a href="#before">Before you come</a><a href="#book">Book with Rosey</a></div>
+
+<header class="hero" id="top"><div class="wrap">
+  <div>
+    <div class="tag">771 Broadway St · Lowell, MA</div>
+    <h1>Your hair is ready <em>before you are.</em></h1>
+    <p>Knotless, boho, twists and cornrows for women and kids. Rosey preps and separates your hair before you arrive, starts on time, and takes her time with tender heads.</p>
+    <div class="ctas"><a class="btn honey" href="#book">Book with Rosey →</a><a class="btn line" href="#styles">See her work</a></div>
+    <div class="rating"><b>★★★★★</b> 4.9 from 104 Google reviews</div>
+  </div>
+  <div class="table" aria-label="Braiding hair already separated into bundles, ready for the appointment">
+    <div class="bundles" id="bundles"></div>
+    <div class="photo-card"><img src="img/s05.jpg" alt="Long knotless braids by Rosey"><span>knotless, mid-back</span></div>
+    <div class="ticket"><small>Your appointment</small><div class="time">9:00 AM</div>
+      <ul><li>Hair separated &amp; ready</li><li>Starts right on time</li><li>Breaks when you need them</li></ul></div>
+  </div>
+</div></header>
+
+<section class="visit" id="visit"><div class="wrap">
+  <div class="tag">Your visit</div>
+  <h2>What happens, from text to finish</h2>
+  <p class="lead">Clients keep mentioning the same things: she's ready, she's on time, and she's gentle. Here's how a visit works.</p>
+  <div class="steps">
+    <div class="step"><div class="clock">Before</div><div class="card"><h3>Send your inspiration picture</h3><p>Text Rosey the look you want. She'll tell you the hair to bring or have ready.</p><q>I'm always pleased with how well she replicates the looks I send her.</q></div></div>
+    <div class="step"><div class="clock">Arrive</div><div class="card"><h3>Your hair is already prepped</h3><p>The braiding hair is separated and laid out before you walk in, so no waiting around.</p><q>She had all of the hair already separated and prepared when we arrived.</q></div></div>
+    <div class="step"><div class="clock">On time</div><div class="card"><h3>She starts when she says</h3><p>Your appointment starts at your appointment time, and she stays focused until you're done.</p><q>She started right at our scheduled appointment time.</q></div></div>
+    <div class="step"><div class="clock">During</div><div class="card"><h3>Gentle, with breaks</h3><p>Tender-headed? Little one who can't sit still? She's patient and gives breaks when you need them.</p><q>Very sweet and patient with me, giving me breaks when I needed.</q></div></div>
+  </div>
+</div></section>
+
+<section class="ribbon" id="styles">
+  <div class="wrap head"><div><div class="tag">Styles</div><h2>Done by Rosey</h2></div><p>Real clients, real chairs at 771 Broadway. Scroll through her recent work.</p></div>
+  <div class="strip" id="strip">
+    <figure><img src="img/s00.jpg" alt="Honey blonde boho braids" loading="lazy"><figcaption>Honey boho</figcaption></figure>
+    <figure><img src="img/s07.jpg" alt="Burgundy goddess braids" loading="lazy"><figcaption>Burgundy goddess</figcaption></figure>
+    <figure><img src="img/s02.jpg" alt="Brown knotless with curls" loading="lazy"><figcaption>Knotless + curls</figcaption></figure>
+    <figure><img src="img/s16.jpg" alt="Men's box braids" loading="lazy"><figcaption>Men's box braids</figcaption></figure>
+    <figure><img src="img/s18.jpg" alt="Blonde boho bob" loading="lazy"><figcaption>Blonde boho bob</figcaption></figure>
+    <figure><img src="img/s03.jpg" alt="Spring twists" loading="lazy"><figcaption>Spring twists</figcaption></figure>
+    <figure><img src="img/s17.jpg" alt="Two-tone jumbo braids" loading="lazy"><figcaption>Two-tone jumbo</figcaption></figure>
+    <figure><img src="img/s19.jpg" alt="Long boho braids" loading="lazy"><figcaption>Long boho</figcaption></figure>
+    <figure><img src="img/s09.jpg" alt="Cornrows" loading="lazy"><figcaption>Cornrows</figcaption></figure>
+    <figure><img src="img/s13.jpg" alt="Ombre knotless" loading="lazy"><figcaption>Ombre knotless</figcaption></figure>
+  </div>
+  <div class="swipe">← scroll →</div>
+</section>
+
+<section class="kids" id="kids"><div class="wrap grid">
+  <div class="pics"><img src="img/s11.jpg" alt="Child with neat braids by Rosey" loading="lazy"><img src="img/s15.jpg" alt="Short braids with curled ends" loading="lazy"></div>
+  <div>
+    <div class="tag">Little ones welcome</div>
+    <h2>Moms bring their kids back, year after year</h2>
+    <ul><li><b>✓</b> Patient with kids who can't sit still</li><li><b>✓</b> Neat styles that last for school</li><li><b>✓</b> Book mom and daughter together</li></ul>
+    <blockquote>"I have been getting mine and my daughter's hair braided with Rosey Bush for over 2 years now."</blockquote>
+    <a class="btn" href="#book" data-who="My child">Book for my child →</a>
+  </div>
+</div></section>
+
+<section class="before" id="before"><div class="wrap">
+  <div class="tag">Before you come</div>
+  <h2>A few things that help</h2>
+  <div class="grid">
+    <div class="tip"><div class="ic">📸</div><h3>Send your picture first</h3><p>Text your inspiration photo so Rosey can prep the right hair and length.</p></div>
+    <div class="tip park"><div class="ic">🅿️</div><h3>Plan your parking</h3><p>Parking right outside 771 Broadway is short-term only. Ask Rosey where to park for a long appointment so you don't get a ticket.</p></div>
+    <div class="tip"><div class="ic">⏰</div><h3>Early starts available</h3><p>Opens at 7 AM. Long styles start early so you're done the same day.</p></div>
+  </div>
+</div></section>
+
+<section class="mirror"><div class="wrap">
+  <div class="tag">Reviews</div>
+  <h2>Notes on the mirror</h2>
+  <div class="glass">
+    <div class="bulbs" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+    <div class="notes">
+      <div class="note">Rosey did an amazing job on my daughter's knotless braids. She took her time, was gentle, and really cared.<b>Google review · 2 months ago</b></div>
+      <div class="note">She did a great job with my Boho Braids. They turned out amazing! It lasted a really long time.<b>Google review · 3 months ago</b></div>
+      <div class="note">At such late notice, she still squeezed me in for the braids and took care of me!<b>Google review</b></div>
+      <div class="note">She braided my 6 year old son's hair really good and fast. Highly recommended.<b>Google review · 2 months ago</b></div>
+      <div class="note">I absolutely love the service, patience and care Rosie has for my hair.<b>Google review · 2 months ago</b></div>
+      <div class="note">She's very patient, especially since I am very tender headed!<b>Google review</b></div>
+    </div>
+  </div>
+</div></section>
+
+<section class="book" id="book"><div class="wrap grid">
+  <div>
+    <div class="tag">Book</div>
+    <h2>Book with Rosey</h2>
+    <p style="color:var(--mute)">Fill this in and WhatsApp opens with your message ready. Attach your inspiration photo in the chat.</p>
+    <dl>
+      <div><dt>Text / WhatsApp</dt><dd><a href="https://wa.me/19787705916" target="_blank" rel="noopener">978-770-5916</a></dd></div>
+      <div><dt>Address</dt><dd>771 Broadway St, Lowell, MA 01854</dd></div>
+      <div><dt>Hours</dt><dd>Opens 7 AM · by appointment</dd></div>
+    </dl>
+    <iframe loading="lazy" title="Map: 771 Broadway St, Lowell MA" src="https://www.google.com/maps?q=42.6424749,-71.3315222&z=16&output=embed"></iframe>
+  </div>
+  <form class="f" id="f">
+    <h3>Appointment request</h3>
+    <label>Who is it for?</label>
+    <div class="who" id="who"><button type="button" class="on">Me</button><button type="button">My child</button><button type="button">Both of us</button></div>
+    <label>Style<select name="s"><option>Knotless braids</option><option>Boho braids</option><option>Goddess braids</option><option>Twists</option><option>Cornrows</option><option>Box braids</option><option>Not sure yet</option></select></label>
+    <label>Length<select name="l"><option>Shoulder</option><option>Mid-back</option><option>Waist</option><option>Bob</option></select></label>
+    <label>Preferred day<input type="date" name="d"></label>
+    <label>Your name<input name="n" required></label>
+    <span class="hint">Tip: add your inspiration photo in WhatsApp after this opens.</span>
+    <button class="btn" type="submit" style="justify-content:center">Send on WhatsApp →</button>
+  </form>
+</div></section>
+
+<footer><div class="wrap"><div>© Rosey Bush African Braiding Hair · 771 Broadway St, Lowell, MA</div><div>Text 978-770-5916</div></div></footer>
+
+<script>
+(function () {
+  const $ = id => document.getElementById(id);
+  const mb = $('menuBtn'), dr = $('drawer');
+  mb.addEventListener('click', () => { const o = dr.classList.toggle('open'); mb.setAttribute('aria-expanded', o); });
+  dr.querySelectorAll('a').forEach(a => a.addEventListener('click', () => { dr.classList.remove('open'); mb.setAttribute('aria-expanded', false); }));
+  // prepped hair bundles laid on the table
+  const cols = ['#1c120e', '#2b1a14', '#7d1f3f', '#a33a5b', '#d39a4a', '#e9bf7a', '#3d241b', '#5a1630', '#c48a3c'];
+  const B = $('bundles');
+  for (let i = 0; i < 9; i++) {
+    const b = document.createElement('span'); b.className = 'bundle';
+    b.style.setProperty('--c', cols[i]); b.style.left = (30 + i * 7.2) + '%'; b.style.top = (8 + (i % 3) * 4) + '%';
+    b.style.height = (300 + (i % 4) * 30) + 'px'; b.style.transform = `rotate(${(i - 4) * 3}deg)`; B.appendChild(b);
+  }
+  let who = 'Me';
+  $('who').addEventListener('click', e => { const b = e.target.closest('button'); if (!b) return; $('who').querySelectorAll('button').forEach(x => x.classList.toggle('on', x === b)); who = b.textContent; });
+  document.querySelectorAll('[data-who]').forEach(a => a.addEventListener('click', () => { [...$('who').children].forEach(x => x.classList.toggle('on', x.textContent === a.dataset.who)); who = a.dataset.who; }));
+  $('f').addEventListener('submit', e => {
+    e.preventDefault(); const f = e.target; const d = f.d.value ? new Date(f.d.value + 'T00:00').toLocaleDateString('en-US', { weekday: 'long', month: 'long', day: 'numeric' }) : 'flexible';
+    const t = `Hi Rosey! I'd like to book braids.\nFor: ${who}\nStyle: ${f.s.value}\nLength: ${f.l.value}\nPreferred day: ${d}\nName: ${f.n.value}\nI'll send my inspiration photo here.`;
+    window.open('https://wa.me/19787705916?text=' + encodeURIComponent(t), '_blank');
+  });
+})();
+</script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.15.1/dist/gsap.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.15.1/dist/ScrollTrigger.min.js"></script>
+<script>
+(function () {
+  const strip = document.getElementById('strip');
+  if (!window.gsap) { strip.parentElement.style.overflowX = 'auto'; return; }
+  gsap.registerPlugin(ScrollTrigger);
+  const mm = gsap.matchMedia();
+  mm.add("(prefers-reduced-motion: no-preference)", () => {
+    gsap.from('.bundle', { scaleY: 0, duration: .9, stagger: .07, ease: 'power3.out', delay: .2 });
+    gsap.from('.photo-card', { y: -40, rotate: 20, opacity: 0, duration: .9, ease: 'back.out(1.6)', delay: .6 });
+    gsap.from('.ticket', { y: 60, opacity: 0, duration: .8, ease: 'back.out(1.6)', delay: .9 });
+    gsap.from('.hero h1, .hero p, .ctas, .rating', { y: 20, opacity: 0, duration: .7, stagger: .1 });
+    gsap.from('.step', { x: -30, opacity: 0, duration: .6, stagger: .15, scrollTrigger: { trigger: '.steps', start: 'top 80%', once: true } });
+    gsap.from('.note', { scale: .7, opacity: 0, duration: .5, stagger: .1, ease: 'back.out(2)', scrollTrigger: { trigger: '.glass', start: 'top 80%', once: true } });
+    gsap.from('.tip', { y: 30, opacity: 0, duration: .6, stagger: .12, scrollTrigger: { trigger: '.before .grid', start: 'top 85%', once: true } });
+  });
+  // pinned sideways ribbon on wider screens; native swipe on phones
+  mm.add("(min-width: 901px) and (prefers-reduced-motion: no-preference)", () => {
+    const dist = () => strip.scrollWidth - window.innerWidth + 60;
+    gsap.to(strip, { x: () => -dist(), ease: 'none', scrollTrigger: { trigger: '.ribbon', start: 'top top', end: () => '+=' + dist(), pin: true, scrub: 1, invalidateOnRefresh: true } });
+  });
+  mm.add("(max-width: 900px), (prefers-reduced-motion: reduce)", () => {
+    strip.parentElement.style.overflowX = 'auto'; strip.style.paddingRight = '20px';
+    return () => { strip.parentElement.style.overflowX = ''; };
+  });
+})();
+</script>
+
+<!-- jb-credit -->
+<div class="jb-credit" style="all:revert;display:block;margin:0;padding:14px 16px calc(14px + env(safe-area-inset-bottom,0px));background:#111;color:#cfcfcf;font:500 13px/1.5 system-ui,-apple-system,Segoe UI,Arial,sans-serif;text-align:center;position:relative;z-index:1">Website designed by <b style="color:#fff;white-space:nowrap">Joseph Bortey</b> · <a href="tel:+233265768743" style="color:#fff;text-decoration:underline;white-space:nowrap">026 576 8743</a></div>
+<style>@media (max-width:760px){.jb-credit{padding-bottom:calc(84px + env(safe-area-inset-bottom,0px))!important}}</style>
+<img src="https://hits.sh/josephbortey2003-droid.github.io/rosey-demo.svg" alt="" width="1" height="1" style="position:absolute;width:1px;height:1px;opacity:0;pointer-events:none" referrerpolicy="no-referrer" loading="eager">
+</body>
+</html>
