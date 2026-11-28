@@ -68,6 +68,10 @@ nav.top .wrap { display: flex; align-items: center; justify-content: space-betwe
 .photo-card { position: absolute; left: 4%; top: 2%; width: 210px; border: 8px solid #fff; border-bottom-width: 34px; transform: rotate(5deg); box-shadow: 0 20px 34px -16px rgba(0,0,0,.7); }
 .photo-card img { width: 100%; height: 250px; object-fit: cover; display: block; }
 .photo-card span { position: absolute; left: 0; right: 0; bottom: -28px; text-align: center; font: 400 15px var(--hand); color: var(--ink); }
+.photo-card.p2 { left: -2%; top: auto; bottom: 0; width: 190px; transform: rotate(-7deg); z-index: 2; }
+.photo-card.p2 img { height: 210px; }
+.photo-card.p3 { left: 27%; top: auto; bottom: -6%; width: 160px; transform: rotate(3deg); z-index: 3; }
+.photo-card.p3 img { height: 170px; }
 
 /* VISIT timeline: soft blush with hand-drawn dotted path */
 .visit { position: relative; overflow: hidden; padding: 100px 0; background-color: var(--blush);
@@ -161,7 +165,8 @@ footer .wrap { display: flex; justify-content: space-between; gap: 16px; flex-wr
   .drawer.open { display: grid; position: fixed; inset: 66px 0 auto 0; z-index: 29; background: var(--brown); padding: 8px 20px 18px; }
   .drawer a { text-decoration: none; color: #fff; padding: 12px 0; border-bottom: 1px solid rgba(255,255,255,.1); font: 700 19px var(--sans); }
   .hero .wrap, .kids .grid, .book .grid { grid-template-columns: 1fr; gap: 34px; }
-  .table { height: 420px; } .photo-card { width: 160px; } .photo-card img { height: 190px; } .ticket { width: 230px; }
+  .table { height: 460px; } .photo-card { width: 150px; } .photo-card img { height: 170px; } .ticket { width: 220px; }
+  .photo-card.p2 { width: 140px; bottom: 2%; } .photo-card.p2 img { height: 150px; } .photo-card.p3 { display: none; }
   .before .grid, .notes { grid-template-columns: 1fr; }
   .kids .pics { height: 380px; } .kids .pics img { height: 280px; }
   .strip figure { width: 240px; } .strip img { height: 330px; }
@@ -191,6 +196,8 @@ footer .wrap { display: flex; justify-content: space-between; gap: 16px; flex-wr
   <div class="table" aria-label="Braiding hair already separated into bundles, ready for the appointment">
     <div class="bundles" id="bundles"></div>
     <div class="photo-card"><img src="img/s05.jpg" alt="Long knotless braids by Rosey"><span>knotless, mid-back</span></div>
+    <div class="photo-card p2"><img src="img/s07.jpg" alt="Burgundy goddess braids by Rosey" style="object-position:50% 30%"><span>burgundy goddess</span></div>
+    <div class="photo-card p3"><img src="img/s11.jpg" alt="A child's braids by Rosey" style="object-position:50% 25%"><span>kids' braids</span></div>
     <div class="ticket"><small>Your appointment</small><div class="time">9:00 AM</div>
       <ul><li>Hair separated &amp; ready</li><li>Starts right on time</li><li>Breaks when you need them</li></ul></div>
   </div>
@@ -323,7 +330,7 @@ footer .wrap { display: flex; justify-content: space-between; gap: 16px; flex-wr
   const mm = gsap.matchMedia();
   mm.add("(prefers-reduced-motion: no-preference)", () => {
     gsap.from('.bundle', { scaleY: 0, duration: .9, stagger: .07, ease: 'power3.out', delay: .2 });
-    gsap.from('.photo-card', { y: -40, rotate: 20, opacity: 0, duration: .9, ease: 'back.out(1.6)', delay: .6 });
+    gsap.from('.photo-card', { y: -40, rotate: 20, opacity: 0, duration: .9, stagger: .18, ease: 'back.out(1.6)', delay: .6 });
     gsap.from('.ticket', { y: 60, opacity: 0, duration: .8, ease: 'back.out(1.6)', delay: .9 });
     gsap.from('.hero h1, .hero p, .ctas, .rating', { y: 20, opacity: 0, duration: .7, stagger: .1 });
     gsap.from('.step', { x: -30, opacity: 0, duration: .6, stagger: .15, scrollTrigger: { trigger: '.steps', start: 'top 80%', once: true } });
