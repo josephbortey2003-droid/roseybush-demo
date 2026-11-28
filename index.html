@@ -53,12 +53,12 @@ nav.top .wrap { display: flex; align-items: center; justify-content: space-betwe
 .hero .btn.line { color: #fff; border-color: rgba(255,255,255,.6); }
 .rating { display: flex; align-items: center; gap: 10px; margin-top: 26px; color: #ecd9cd; font-size: 15.5px; }
 .rating b { color: var(--honey); letter-spacing: .1em; font-size: 18px; }
-.table { position: relative; height: 520px; }
+.table { position: relative; height: 580px; }
 .bundles { position: absolute; inset: 0; }
 .bundle { position: absolute; width: 46px; border-radius: 6px 6px 24px 24px; transform-origin: 50% 0;
   background: repeating-linear-gradient(90deg, rgba(255,255,255,.14) 0 2px, transparent 2px 5px), var(--c); box-shadow: 0 14px 18px -10px rgba(0,0,0,.6); }
 .bundle::before { content: ""; position: absolute; left: -4px; right: -4px; top: 18%; height: 14px; border-radius: 4px; background: #f3ede4; box-shadow: inset 0 -3px 0 rgba(0,0,0,.12); }
-.ticket { position: absolute; right: 2%; bottom: 6%; width: 270px; background: var(--cream); color: var(--ink); border-radius: 14px; padding: 18px 20px 16px; transform: rotate(-4deg);
+.ticket { position: absolute; z-index: 4; right: 0; bottom: 8%; width: 270px; background: var(--cream); color: var(--ink); border-radius: 14px; padding: 18px 20px 16px; transform: rotate(-4deg);
   box-shadow: 0 24px 40px -18px rgba(0,0,0,.7); }
 .ticket::before { content: ""; position: absolute; left: 0; right: 0; top: 64px; border-top: 2px dashed #d9c4b3; }
 .ticket small { font: 700 11px var(--sans); letter-spacing: .2em; text-transform: uppercase; color: var(--mute); }
@@ -68,9 +68,9 @@ nav.top .wrap { display: flex; align-items: center; justify-content: space-betwe
 .photo-card { position: absolute; left: 4%; top: 2%; width: 210px; border: 8px solid #fff; border-bottom-width: 34px; transform: rotate(5deg); box-shadow: 0 20px 34px -16px rgba(0,0,0,.7); }
 .photo-card img { width: 100%; height: 250px; object-fit: cover; display: block; }
 .photo-card span { position: absolute; left: 0; right: 0; bottom: -28px; text-align: center; font: 400 15px var(--hand); color: var(--ink); }
-.photo-card.p2 { left: -2%; top: auto; bottom: 0; width: 190px; transform: rotate(-7deg); z-index: 2; }
+.photo-card.p2 { left: -4%; top: auto; bottom: -2%; width: 185px; transform: rotate(-7deg); z-index: 2; }
 .photo-card.p2 img { height: 210px; }
-.photo-card.p3 { left: 27%; top: auto; bottom: -6%; width: 160px; transform: rotate(3deg); z-index: 3; }
+.photo-card.p3 { left: 25%; top: auto; bottom: -9%; width: 150px; transform: rotate(3deg); z-index: 3; }
 .photo-card.p3 img { height: 170px; }
 
 /* VISIT timeline: soft blush with hand-drawn dotted path */
